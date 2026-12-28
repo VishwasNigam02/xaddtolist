@@ -2,6 +2,8 @@
 
 A React app for typing items, adding them to a list, and removing them again.
 
+**Live demo:** https://xaddtolist-psi.vercel.app
+
 ## Features
 
 - Add an item with the **Add** button or the Enter key. The input is cleared, ready for the next one.
